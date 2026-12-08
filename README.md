@@ -33,4 +33,4 @@ This allows users to quickly search and explore movies and TV shows in one place
 
  Challenges and Learnings
  
-One of the main challenges in this project was working with asynchronous data using the Fetch API and dynamically updating the DOM.  
+One of the main challenges in this project was working with asynchronous data using the 
