@@ -38,8 +38,3 @@ Through this project, I strengthened my understanding of:
 - Handling user input
 - Working with APIs
 - Asynchronous JavaScript
-- Updating the UI dynamically
-
-
-How to Run the Project
-No additional setup is required.
