@@ -41,5 +41,3 @@ Through this project, I strengthened my understanding of:
 - Updating the UI dynamically
 
 
-How to Run the Project
-No additional setup is required. 
